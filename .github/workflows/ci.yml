@@ -48,7 +48,12 @@ jobs:
 
   deploy:
     needs: [check, e2e]
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    # Deploy is manual-only until this repo has deploy credentials. As written it ran on
+    # every push to main and failed at the wrangler step for a missing
+    # CLOUDFLARE_API_TOKEN -- a red check produced by the absence of a secret, not by the
+    # code. It failed closed, so nothing was ever deployed; making it explicit stops the
+    # noise and stops a future push from attempting a deploy nobody asked for.
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ["self-hosted", "Linux", "X64", "seolith-local", "node-capable"]
     timeout-minutes: 10
     steps:
