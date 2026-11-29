@@ -1,5 +1,5 @@
 name: ci
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 
 # Least privilege: every job reads the repo and nothing else. Third-party and
 # first-party actions alike are pinned to a full commit SHA (the tag is the
@@ -48,7 +48,7 @@ jobs:
 
   deploy:
     needs: [check, e2e]
-    # Deploy is manual-only until this repo has deploy credentials. As written it ran on
+    # Deploy is manual-only (Actions → ci → Run workflow on main). As written it ran on
     # every push to main and failed at the wrangler step for a missing
     # CLOUDFLARE_API_TOKEN -- a red check produced by the absence of a secret, not by the
     # code. It failed closed, so nothing was ever deployed; making it explicit stops the
