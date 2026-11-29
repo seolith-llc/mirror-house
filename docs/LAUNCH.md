@@ -6,7 +6,7 @@ game itself — [PRIVACY.md](../PRIVACY.md) is the promise, this file is the
 megaphone.
 
 - Play link (edit once if the deployment moves): **<https://mirror-house.seolith.com>**
-- Repo / issues: **<https://github.com/seolithdev01/mirror-house>**
+- Repo / issues: **<https://github.com/seolith-llc/mirror-house>**
 - Store listing copy: [STORE-LISTING.md](STORE-LISTING.md) · build runbook:
   [BUILD-STORES.md](BUILD-STORES.md) · what shipped: [CHANGELOG.md](../CHANGELOG.md)
 
@@ -47,7 +47,7 @@ code, and there's a Daily everyone on Earth gets the same floor of.
 > tiers are coming. I'd love feedback on: how the difficulty ramps (floor 1 vs
 > the Dwaar), which input mode you settled into, and anything that fights the
 > accessibility settings instead of helping. Bugs → GitHub issues with your
-> seed code; the layout reproduces itself: <https://github.com/seolithdev01/mirror-house/issues>
+> seed code; the layout reproduces itself: <https://github.com/seolith-llc/mirror-house/issues>
 
 ### हिंदी draft (r/WebGames का हिंदी अवतरण / सोशल पोस्ट)
 
@@ -65,7 +65,7 @@ code, and there's a Daily everyone on Earth gets the same floor of.
 
 **प्रतिक्रिया का अनुरोध:**
 
-> यह 0.2.0 बीटा है — चरण 1 (मंज़िल 1–10) पूरा है। कठिनाई की चढ़ाई, आपका इनपुट-मोड, और सुगम्यता की सेटिंग्स पर आपकी राय बहुत कीमती है। बग यहाँ लिखें (अपना सीड कोड सहित): <https://github.com/seolithdev01/mirror-house/issues>
+> यह 0.2.0 बीटा है — चरण 1 (मंज़िल 1–10) पूरा है। कठिनाई की चढ़ाई, आपका इनपुट-मोड, और सुगम्यता की सेटिंग्स पर आपकी राय बहुत कीमती है। बग यहाँ लिखें (अपना सीड कोड सहित): <https://github.com/seolith-llc/mirror-house/issues>
 
 ## 2. General-audience draft (r/InternetIsBeautiful and anywhere non-gamer)
 
@@ -94,7 +94,7 @@ Try floor one (2–5 minutes, that's the whole loop):
 
 > It's a beta — if floor 1 doesn't click within the first minute, tell me
 > where you got stuck. Everything from difficulty to the Hindi text is fair
-> game: <https://github.com/seolithdev01/mirror-house/issues>
+> game: <https://github.com/seolith-llc/mirror-house/issues>
 
 ### हिंदी draft (सामान्य श्रोता)
 
@@ -109,7 +109,7 @@ Try floor one (2–5 minutes, that's the whole loop):
 - सच में सुगम — एक हाथ से माउस-मोड, सभी कुंजियाँ बदलना, कैप्शन, चमक कम करना, बड़े अक्षर, और पूरी मंज़िल वहाँ से खेलने लायक 2D नक्शा — हिंदी में भी।
 
 **लिंक:** <https://mirror-house.seolith.com>
-**प्रतिक्रिया:** यह बीटा है — पहली मंज़िल पर अटकें तो बताइए कहाँ: <https://github.com/seolithdev01/mirror-house/issues>
+**प्रतिक्रिया:** यह बीटा है — पहली मंज़िल पर अटकें तो बताइए कहाँ: <https://github.com/seolith-llc/mirror-house/issues>
 
 ## 3. Venue-pilot pitch (local ventures)
 

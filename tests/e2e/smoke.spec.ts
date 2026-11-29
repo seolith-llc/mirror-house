@@ -367,10 +367,10 @@ test('beta: About opens via ⓘ beside 🌐, shows version + links, stacks over 
     .locator('#mh-about-links a')
     .evaluateAll((els) => els.map((a) => (a as HTMLAnchorElement).getAttribute('href')));
   expect(hrefs).toEqual([
-    'https://github.com/seolithdev01/mirror-house',
-    'https://github.com/seolithdev01/mirror-house/blob/main/PRIVACY.md',
-    'https://github.com/seolithdev01/mirror-house/blob/main/PROVENANCE.md',
-    'https://github.com/seolithdev01/mirror-house/blob/main/LICENSE',
+    'https://github.com/seolith-llc/mirror-house',
+    'https://github.com/seolith-llc/mirror-house/blob/main/PRIVACY.md',
+    'https://github.com/seolith-llc/mirror-house/blob/main/PROVENANCE.md',
+    'https://github.com/seolith-llc/mirror-house/blob/main/LICENSE',
   ]);
 
   // the support row: Host a floor always; no donation link in an unconfigured build
@@ -425,7 +425,7 @@ test('beta: 📮 composer opens with diagnostics prefilled; GitHub/mailto hrefs 
   // the GitHub exit: repo new-issue URL, the bug template, from-game label,
   // and the body URL-encoded (raw %0A) and decodable back to the textarea
   const gh = await page.locator('#mh-feedback-github').getAttribute('href');
-  expect(gh!.startsWith('https://github.com/seolithdev01/mirror-house/issues/new?')).toBe(true);
+  expect(gh!.startsWith('https://github.com/seolith-llc/mirror-house/issues/new?')).toBe(true);
   expect(gh).toContain('%0A'); // encoded, never bare newlines
   const ghParams = new URLSearchParams(gh!.slice(gh!.indexOf('?') + 1));
   expect(ghParams.get('template')).toBe('bug_report.md');

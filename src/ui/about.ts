@@ -21,16 +21,16 @@ import { fill, t, type Lang } from './i18n';
  *  https form (never a relative path — the panel may be read off a PWA window
  *  with no address bar to resolve one against). */
 export const ABOUT_LINKS: readonly { key: string; href: string }[] = [
-  { key: 'about.source', href: 'https://github.com/seolithdev01/mirror-house' },
+  { key: 'about.source', href: 'https://github.com/seolith-llc/mirror-house' },
   {
     key: 'about.privacy',
-    href: 'https://github.com/seolithdev01/mirror-house/blob/main/PRIVACY.md',
+    href: 'https://github.com/seolith-llc/mirror-house/blob/main/PRIVACY.md',
   },
   {
     key: 'about.provenance',
-    href: 'https://github.com/seolithdev01/mirror-house/blob/main/PROVENANCE.md',
+    href: 'https://github.com/seolith-llc/mirror-house/blob/main/PROVENANCE.md',
   },
-  { key: 'about.license', href: 'https://github.com/seolithdev01/mirror-house/blob/main/LICENSE' },
+  { key: 'about.license', href: 'https://github.com/seolith-llc/mirror-house/blob/main/LICENSE' },
 ];
 
 /** The support row under the launch links — how the house pays its way

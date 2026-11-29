@@ -29,7 +29,7 @@ import { tmpdir } from 'node:os';
 const args = new Set(process.argv.slice(2));
 const urlArg = [...args].find((a) => a.startsWith('--url='));
 const SITE = urlArg ? urlArg.slice(6) : 'https://mirror-house.seolith.com';
-const REPO = 'seolithdev01/mirror-house';
+const REPO = 'seolith-llc/mirror-house';
 const date = new Date().toISOString().slice(0, 10);
 
 const sh = (cmd, opts = {}) => {

@@ -12,7 +12,7 @@ no read API at all (triage is wrangler, maintainer-side only).
 
 Please report privately — do not open a public issue for a security problem.
 
-- **GitHub:** [open a private advisory](https://github.com/seolithdev01/mirror-house/security/advisories/new)
+- **GitHub:** [open a private advisory](https://github.com/seolith-llc/mirror-house/security/advisories/new)
 - **Email:** <itsupport01@seolith.com>
 
 Include what you found, how to reproduce it, and the URL or commit you

@@ -44,4 +44,4 @@ Mirror House is installable (PWA) and plays with the network cut. Once the servi
 
 ## Contact
 
-Questions about any of this: open an issue at **github.com/seolithdev01/mirror-house/issues**. Bugs can be filed with a seed code — a seed reproduces a floor layout and contains no information about you.
+Questions about any of this: open an issue at **github.com/seolith-llc/mirror-house/issues**. Bugs can be filed with a seed code — a seed reproduces a floor layout and contains no information about you.

@@ -43,4 +43,4 @@ After the five solo sessions, if you want one shared conversation: hand everyone
 
 ## After the session
 
-File findings as issues at github.com/seolithdev01/mirror-house/issues with the seed code and the timestamp — a seed reproduces the exact floor they were on. Triage in three buckets: **can't-start** (first 60 s failures), **can't-advance** (beacon/door confusion), **won't-return** (question 6 answers).
+File findings as issues at github.com/seolith-llc/mirror-house/issues with the seed code and the timestamp — a seed reproduces the exact floor they were on. Triage in three buckets: **can't-start** (first 60 s failures), **can't-advance** (beacon/door confusion), **won't-return** (question 6 answers).

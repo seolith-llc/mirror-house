@@ -218,7 +218,7 @@ export const FAQ: readonly FaqEntry[] = [
   },
   {
     q: 'I found a bug.',
-    a: 'Thank you — please file it at github.com/seolithdev01/mirror-house/issues with your seed code; the layout reproduces itself.',
+    a: 'Thank you — please file it at github.com/seolith-llc/mirror-house/issues with your seed code; the layout reproduces itself.',
   },
   {
     q: 'How do I report a bug or share an idea?',

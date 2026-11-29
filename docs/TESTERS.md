@@ -13,7 +13,7 @@ your note, one screenshot (the moment the form opened), and the technical
 details listed in the form to the developers' private feedback store. You
 always see the exact text and the screenshot preview first, and the
 GitHub/email doors hand the same text over instead. (Details: the repo's
-[PRIVACY.md](https://github.com/seolithdev01/mirror-house/blob/main/PRIVACY.md).)
+[PRIVACY.md](https://github.com/seolith-llc/mirror-house/blob/main/PRIVACY.md).)
 
 ## Quick start — your personal link
 
@@ -97,7 +97,7 @@ Three doors, best first:
      maintainers, triaging from their own terminal, ever see it);
    - **Open GitHub issue** builds a fully prefilled issue (template, labels,
      your text + diagnostics) in
-     [github.com/seolithdev01/mirror-house/issues](https://github.com/seolithdev01/mirror-house/issues)
+     [github.com/seolith-llc/mirror-house/issues](https://github.com/seolith-llc/mirror-house/issues)
      — needs a (free) GitHub account;
    - **Email instead** opens your mail client with the same body addressed to
      the support alias **itsupport01@seolith.com** — for testers without

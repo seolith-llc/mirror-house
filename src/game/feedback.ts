@@ -12,7 +12,7 @@
 // send, and it carries exactly the body they just read.
 
 /** The repo's new-issue endpoint — the one URL the [Open GitHub issue] builds. */
-export const ISSUE_URL = 'https://github.com/seolithdev01/mirror-house/issues/new';
+export const ISSUE_URL = 'https://github.com/seolith-llc/mirror-house/issues/new';
 
 /** The support alias the composer's [Email instead] writes to. A constant, not
  *  a config: the address the project owner published for this purpose. */

@@ -19,7 +19,7 @@ case is steps + expected result.
   case needs the keyboard shortcut you don't have; every verb has a button.
 - A case **passes** when every expected line holds. Anything else is a 🐞 —
   send it via 📮 (it auto-attaches diagnostics) or
-  [repo issues](https://github.com/seolithdev01/mirror-house/issues), with
+  [repo issues](https://github.com/seolith-llc/mirror-house/issues), with
   the case ID and your chip's `SEED:FLOOR`.
 
 ## 1. Smoke — the six-step loop [SMK]
@@ -673,6 +673,6 @@ minutes to hours.
 ---
 
 _Found something? 📮 in-game (top right) or
-[github.com/seolithdev01/mirror-house/issues](https://github.com/seolithdev01/mirror-house/issues)
+[github.com/seolith-llc/mirror-house/issues](https://github.com/seolith-llc/mirror-house/issues)
 — always with your chip's `SEED:FLOOR`. Private things: reply to your
 invite email._
