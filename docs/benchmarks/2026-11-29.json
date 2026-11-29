@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-29",
+  "commit": "d89c5bf",
+  "site": "https://mirror-house.seolith.com",
+  "performance": {
+    "jsGzipKB": 211.5,
+    "cssGzipKB": 0,
+    "distTotalKB": 1581.3,
+    "lighthouse": {
+      "performance": 72,
+      "accessibility": 100,
+      "bestPractices": 92,
+      "seo": 100,
+      "fcpMs": 1695,
+      "lcpMs": 3315,
+      "tbtMs": 724,
+      "cls": 0.012
+    }
+  },
+  "security": {
+    "vulnsAll": 0,
+    "vulnsProd": 0,
+    "vulnsHighOrCritical": 0,
+    "headers": {
+      "present": 7,
+      "of": 7,
+      "missing": [],
+      "cspUnsafeInline": false,
+      "cspUnsafeEval": false
+    }
+  },
+  "functionality": {
+    "unitTotal": 1110,
+    "unitFailed": 0,
+    "lintErrors": 0,
+    "typecheckOk": true,
+    "e2eTotal": 60,
+    "e2eFailed": 0,
+    "e2eFlaky": 0
+  },
+  "features": {
+    "srcModules": 65,
+    "srcLines": 16992,
+    "e2eScenarios": 57,
+    "i18nKeys": 450,
+    "pwa": true,
+    "androidBuild": true,
+    "iosBuild": false
+  },
+  "reach": {
+    "siteStatus": 200,
+    "ghStars": 0,
+    "ghForks": 0,
+    "ghWatchers": 0,
+    "ghViews14d": 0,
+    "ghUniqueVisitors14d": 0,
+    "ghClones14d": 320,
+    "ghOpenIssues": 1
+  }
+}
