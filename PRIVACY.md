@@ -30,7 +30,7 @@ What the server does with it: validates the payload against the same contract th
 
 ## Your rights (EEA/UK & California)
 
-If you visit from the EEA or the UK (GDPR): the one optional flow on this site — feedback — runs on your consent. You give it by pressing SEND, after the form has disclosed exactly what ships; you withdraw it by simply not pressing SEND. You can ask us to erase a report you already sent: write to **itsupport01@seolith.com** and we locate the report by its title and date and delete it from the private bucket. We store no account, no profile, and nothing else about you.
+If you visit from the EEA or the UK (GDPR): the one optional flow on this site — feedback — runs on your consent. You give it by pressing SEND, after the form has disclosed exactly what ships; you withdraw it by simply not pressing SEND. You can ask us to erase a report you already sent: write to **itsupport01@seolith.com** and we locate the report by its title, content, and date and delete it from the private bucket. We store no account, no profile, and nothing else about you.
 
 If you are a California resident (CCPA/CPRA): nothing about you is sold or shared — no third party receives anything from us. The right to know is this policy; the right to delete is the same email request.
 

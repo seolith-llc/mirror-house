@@ -21,7 +21,7 @@ Mirror House is a free, open-source browser game, also packaged as installable s
 
 Your saves live on your device and belong to you.
 
-Feedback you send is yours too. By pressing SEND you give us a narrow, perpetual licence to use, reproduce, and adapt that report (including any screenshot it carries) to operate, fix, and improve Mirror House, and for nothing beyond that. Don't send anyone else's personal data, or content you have no right to share.
+Feedback you send is yours too. By pressing SEND you give us a narrow, perpetual license to use, reproduce, and adapt that report (including any screenshot it carries) to operate, fix, and improve Mirror House, and for nothing beyond that. Don't send anyone else's personal data, or content you have no right to share.
 
 ## Acceptable use
 
