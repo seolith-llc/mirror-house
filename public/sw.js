@@ -56,6 +56,7 @@ const PRECACHE = [
   '/atlas.html', // ui-pod — the system atlas now ships on-site
   '/atlas.js',
   '/privacy.html', // t16 — the privacy promise ships on-site too (the store listings link it)
+  '/terms.html', // t17 — the terms of service ship beside it
   ...FONTS,
   ...ASSETS,
 ];
@@ -114,14 +115,16 @@ self.addEventListener('fetch', (event) => {
     // final review: an ATLAS navigation serves the precached atlas.html
     // instead, never the game shell (the atlas is its own page now);
     // t16: same for PRIVACY — an offline /privacy.html serves the precached
-    // privacy page, never the shell
+    // privacy page, never the shell; t17: and /terms the terms page
     event.respondWith(
       fetch(req).catch(() =>
         url.pathname.includes('atlas')
           ? caches.match('atlas.html')
           : url.pathname.includes('privacy')
             ? caches.match('privacy.html')
-            : caches.match('/'),
+            : url.pathname.includes('terms')
+              ? caches.match('terms.html')
+              : caches.match('/'),
       ),
     );
     return;

@@ -3467,3 +3467,23 @@ test('t16: privacy page serves and sw reaches it', async ({ page, request }) => 
   await expect(page.locator('footer a[href="/"]')).toHaveCount(1);
   expect(errors).toEqual([]);
 });
+
+test('t17: terms page serves and sw reaches it', async ({ page, request }) => {
+  const errors = collectErrors(page);
+  const res = await request.get('/terms.html');
+  expect(res.status()).toBe(200);
+  expect(res.headers()['content-type']).toContain('text/html');
+  const html = await res.text();
+  expect(html).toContain('The short version');
+  expect(html).toContain('Governing law');
+  expect(html).toContain('itsupport01@seolith.com');
+
+  const sw = await (await request.get('/sw.js')).text();
+  expect(sw).toContain("'/terms.html'");
+  expect(sw).toContain("caches.match('terms.html')");
+
+  await page.goto('/terms.html');
+  await expect(page.locator('footer a[href="/privacy"]')).toHaveCount(1);
+  await expect(page.locator('footer a[href="/"]')).toHaveCount(1);
+  expect(errors).toEqual([]);
+});
