@@ -120,6 +120,7 @@
   <h2><span class="no">02 ·</span> Your save lives on your device</h2>
   <p>Everything persistent — your look, input mode, mute and language choices, shards, streak, best times, accessibility settings, and your floor in the campaign — is one record in your browser's <strong>IndexedDB</strong> (database <code>mirror-house</code>, store <code>save</code>, key <code>main</code>). A legacy save from earlier milestones sat in <code>localStorage</code> and migrates itself to IndexedDB once on boot; nothing is written there afterwards.</p>
   <p>Clearing the site's browser data (or the IndexedDB record) deletes your progress completely and unrecoverably. Nothing sends it anywhere on its own.</p>
+  <p>Deleting your save is yours alone: clear the site's storage in your browser, or uninstall the installed app — we cannot do it for you, and we cannot read it.</p>
 </section>
 
 <section>
@@ -135,29 +136,48 @@
 </section>
 
 <section>
-  <h2><span class="no">05 ·</span> Content-Security-Policy</h2>
-  <p>The served site locks the browser down with a strict CSP (<code>public/_headers</code>):</p>
-  <div class="panel">
-<pre><code>default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline';
-img-src 'self' data:; connect-src 'self'; font-src 'self';
-frame-ancestors 'none'; base-uri 'self'; form-action 'self'</code></pre>
-  </div>
-  <p>Scripts and connections may only come from this origin — so even a hypothetical injected script could not exfiltrate to any third party; the only writable network door is this origin's own, schema-validated and rate-limited feedback endpoint. <code>frame-ancestors 'none'</code> forbids embedding the game elsewhere.</p>
+  <h2><span class="no">05 ·</span> Your rights (EEA/UK &amp; California)</h2>
+  <p>If you visit from the EEA or the UK (GDPR): the one optional flow on this site — feedback — runs on your consent. You give it by pressing SEND, after the form has disclosed exactly what ships; you withdraw it by simply not pressing SEND. You can ask us to erase a report you already sent: write to <a href="mailto:itsupport01@seolith.com"><strong>itsupport01@seolith.com</strong></a> and we locate the report by its title and date and delete it from the private bucket. We store no account, no profile, and nothing else about you.</p>
+  <p>If you are a California resident (CCPA/CPRA): nothing about you is sold or shared — no third party receives anything from us. The right to know is this policy; the right to delete is the same email request.</p>
+  <p>One honest limit of the mechanism: reports carry no identity. If your note didn't include contact details, we match your request to the report by its title, content, and date.</p>
 </section>
 
 <section>
-  <h2><span class="no">06 ·</span> Offline</h2>
+  <h2><span class="no">06 ·</span> Security</h2>
+  <p>In transit: the site is HTTPS-only. The host sets HSTS for a year (subdomains included), and the CSP below carries <code>upgrade-insecure-requests</code>, so nothing is loaded over plain HTTP.</p>
+  <p>At rest: feedback reports sit in a <strong>private</strong> Cloudflare R2 bucket — R2 encrypts stored objects at rest by default. There is no public read path (see Feedback above).</p>
+  <p>Your save never leaves your device, so its security is your device's.</p>
+</section>
+
+<section>
+  <h2><span class="no">07 ·</span> No cookies</h2>
+  <p>The site sets no cookies — verified 2026-11-30 against the production host: no <code>Set-Cookie</code> header on the game or on the feedback endpoint. There is no cookie banner because there is nothing to consent to.</p>
+</section>
+
+<section>
+  <h2><span class="no">08 ·</span> Content-Security-Policy</h2>
+  <p>The served site locks the browser down with a strict CSP (<code>public/_headers</code>):</p>
+  <div class="panel">
+<pre><code>default-src 'self'; script-src 'self'; style-src 'self' __MH_STYLE_HASHES__; img-src 'self' data:; connect-src 'self'; font-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types mh</code></pre>
+  </div>
+  <p>The one token that is not literal is <code>__MH_STYLE_HASHES__</code>: at build, the pipeline sha256-hashes each shipped page's single inline <code>&lt;style&gt;</code> block and stamps those hashes into the served header — so <code>style-src</code> allows exactly these pages' own stylesheets, and no other inline style. The page you are reading is served under this same policy.</p>
+  <p>Scripts and connections may only come from this origin — so even a hypothetical injected script could not exfiltrate to any third party; the only writable network door is this origin's own, schema-validated and rate-limited feedback endpoint. <code>object-src 'none'</code> admits no plugin content, <code>upgrade-insecure-requests</code> upgrades every request to HTTPS, Trusted Types (<code>require-trusted-types-for 'script'; trusted-types mh</code>) fence the script sinks, and <code>frame-ancestors 'none'</code> forbids embedding the game elsewhere.</p>
+</section>
+
+<section>
+  <h2><span class="no">09 ·</span> Offline</h2>
   <p>Mirror House is installable (PWA) and plays with the network cut. Once the service worker has cached the shell, the game never needs the network again to run.</p>
 </section>
 
 <section>
-  <h2><span class="no">07 ·</span> Contact</h2>
+  <h2><span class="no">10 ·</span> Contact</h2>
   <p>Questions about any of this: open an issue at <a href="https://github.com/seolith-llc/mirror-house/issues">github.com/seolith-llc/mirror-house/issues</a>. Bugs can be filed with a seed code — a seed reproduces a floor layout and contains no information about you.</p>
-  <p>Or write to the support alias the composer's [Email instead] button offers: <a href="mailto:itsupport01@seolith.com">itsupport01@seolith.com</a>. You see and edit everything before anything is sent.</p>
+  <p>Or write to the support alias the composer's [Email instead] button offers: <a href="mailto:itsupport01@seolith.com">itsupport01@seolith.com</a>. You see and edit everything before anything is sent. This is also the address for the erasure and rights requests described above.</p>
 </section>
 
 <footer>
   <a href="/">← back to the house</a> ·
+  <a href="/terms">Terms</a> ·
   <a href="https://mirror-house.seolith.com">play</a> ·
   <a href="https://github.com/seolith-llc/mirror-house/blob/main/PRIVACY.md">PRIVACY.md — this page's source</a> ·
   <a href="https://github.com/seolith-llc/mirror-house">source</a>

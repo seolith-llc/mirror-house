@@ -3451,6 +3451,11 @@ test('t16: privacy page serves and sw reaches it', async ({ page, request }) => 
   expect(html).toContain('nothing reaches us unless you send it');
   expect(html).toContain('api/feedback');
   expect(html).toContain('itsupport01@seolith.com');
+  // t17 — the truth refresh ships too: the rights and no-cookies sections,
+  // and the footer link to the /terms page (Task 2's surface)
+  expect(html).toContain('Your rights');
+  expect(html).toContain('No cookies');
+  expect(html).toContain('/terms');
 
   // the service worker banks the page and names it in the navigate fallback
   const sw = await (await request.get('http://localhost:5173/sw.js')).text();
