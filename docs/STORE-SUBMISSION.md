@@ -65,6 +65,9 @@ entry point has moved between console versions)**.
    → add the five tester addresses from the **git-ignored invites list**
    ([docs/invites/](invites/), see [TESTERS.md](TESTERS.md) — never commit
    real addresses) → copy the **opt-in URL** into each tester's invite file.
+   Never offer anything for a review and never write one yourself: testers
+   play free builds, and every store review must be their own (Play and
+   App Store policy).
 
 ### A3. App content (the one-time gates) — Policy → App content
 
